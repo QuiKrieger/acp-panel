@@ -1,0 +1,3 @@
+# storage/ should live outside the web root (it does, by default: only public/ is served).
+# This is a safety net in case the whole project folder is exposed by mistake.
+Require all denied
